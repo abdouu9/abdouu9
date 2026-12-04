@@ -1,6 +1,6 @@
 # Hi, I'm Abdou 👋
 
-### Data Analyst | Business Intelligence | Data Science
+### Data Analysis | Business Intelligence | Data Science
 
 Recent engineering graduate, interested in transforming raw data into meaningful insights and building data-driven solutions.
 
