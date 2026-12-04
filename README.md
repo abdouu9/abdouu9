@@ -22,7 +22,8 @@ I enjoy working across the data lifecycle, from data extraction and transformati
 - **Payroll Anomaly Detection:** End-to-end data processing and anomaly detection solution using SQL Server, Python, Machine Learning, and Streamlit.
 - **E-commerce Customer Churn Prediction:** Predictive modeling using XGBoost and customer retention analysis.
 - **Container Yard Optimization:** Python-based decision-support proof of concept for container storage allocation.
-
+- **Gemstone Classification:** CNN classification model 87 using ImageNet-pretrained EfficientNetB0 and data augmentation.
+  
 ### 📫 Connect with Me
 
 - Email: [abdouarras24@gmail.com]
