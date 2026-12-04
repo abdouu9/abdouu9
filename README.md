@@ -2,7 +2,7 @@
 
 ### Data Analyst | Business Intelligence | Data Science
 
-Recent MIAGE engineering graduate from École Marocaine des Sciences de l'Ingénieur (EMSI), interested in transforming raw data into meaningful insights and building data-driven solutions.
+Recent engineering graduate, interested in transforming raw data into meaningful insights and building data-driven solutions.
 
 I enjoy working across the data lifecycle, from data extraction and transformation to analysis, visualization, and predictive modeling.
 
